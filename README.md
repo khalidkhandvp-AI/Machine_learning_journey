@@ -1,2 +1,12 @@
 # Machine_learning_journey
-My AI and ML  journey  after 4th samester.
+Hello, I am Khalid Khan.
+
+BS Artificial Intelligence student.
+
+Currently learning :
+-python 
+-Numpay
+-Pandas
+-Machine Learning
+
+This repository contains my learning journey and projects.
